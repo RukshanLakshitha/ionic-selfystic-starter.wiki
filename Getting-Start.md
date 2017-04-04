@@ -17,7 +17,7 @@ Running the app
 
 If you come across errors related hooks;
 
-* Delete the **hooks ** folder.
+* Delete the **hooks** folder.
 * Continue setting up the environment.
 
 If you come across errors related node modules;
