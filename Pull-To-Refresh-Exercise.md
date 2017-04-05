@@ -2,7 +2,7 @@
 
 With VS Code on Windows PC
 
-* Create a new ionic project by running `ionic start ionic-refresh tab`
+* Create a new ionic project by running `ionic start ionic-refresh tabs`
 * Run `ionic serve --lab` to view side-by-side on both iOS and Android platforms
 * Write a randomize algorithm in the `services.js`
 
