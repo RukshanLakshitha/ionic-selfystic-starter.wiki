@@ -2,7 +2,7 @@
 With VS Code on Windows PC
 
 * Install ngCordova dependency by running `bower install ngCordova --save`
-* Run ionic plugin add cordova-plugin-camera --save to install the Camera plugin
+* Run `ionic plugin add cordova-plugin-camera --save` to install the Camera plugin
 * Add ng-cordova.js to the index.html
 
 ```
